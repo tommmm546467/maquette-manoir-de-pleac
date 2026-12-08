@@ -126,11 +126,21 @@ dialog.visionneuse::backdrop { background: rgba(12, 18, 24, .94); }
 .point { background: var(--abricot); color: var(--aubergine-nuit); }
 .point.est-allume { background: var(--aubergine); color: #fff; }
 
-/* La piscine-spa sur l'accueil : le carrousel du gabarit, puis ses chiffres en pastilles */
-.piscine-citation { max-width: 680px; margin: 0 auto 40px; }
-.piscine-pastilles { justify-content: center; margin-top: 30px; }
-.piscine-pastilles li strong { color: var(--aubergine); font-weight: 700; margin-right: 4px; }
-.piscine-suite { display: flex; justify-content: center; margin-top: 30px; }
+/* Les avis de l'accueil : deux notes et trois citations, sans défilement */
+.avis-simple { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.avis-simple .carte-avis { width: auto; }
+.notes { margin-bottom: 30px; }
+
+/* Les portes : la ligne des chambres d'hôtes sous les quatre portes */
+.portes-suite { text-align: center; margin: 30px 0 0; font-size: 17px; }
+.portes-suite a { color: var(--aubergine); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Le domaine sur l'accueil : le carrousel du gabarit, puis quatre icônes */
+.domaine-icones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; list-style: none; padding: 0; margin: 34px 0 0; }
+.domaine-icone { display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; background: var(--blanc); border-radius: var(--rayon-petit); padding: 26px 14px; box-shadow: var(--ombre-douce); }
+.domaine-icone span { display: grid; place-items: center; width: 60px; height: 60px; border-radius: 50%; background: rgba(43, 63, 84, .09); color: var(--aubergine); }
+.domaine-icone svg { width: 30px; height: 30px; }
+.domaine-icone strong { font: 600 20px/1.2 var(--f-titre); color: var(--encre); }
 
 /* Le parc : le bandeau photo du gabarit, ses pastilles sur la photo */
 #le-parc .dehors__texte p { font-size: clamp(18px, 1.7vw, 21px); margin-bottom: 6px; }
@@ -207,6 +217,8 @@ dialog.visionneuse::backdrop { background: rgba(12, 18, 24, .94); }
   .services--compris { grid-template-columns: repeat(2, 1fr); }
   .tuiles { grid-template-columns: repeat(2, 1fr); }
   .chiffres { grid-template-columns: repeat(2, 1fr); }
+  .avis-simple { grid-template-columns: 1fr; }
+  .domaine-icones { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 767px) {
   body { padding-bottom: 64px; }
@@ -229,6 +241,10 @@ dialog.visionneuse::backdrop { background: rgba(12, 18, 24, .94); }
   .tuiles { grid-template-columns: 1fr; }
   .occasions { grid-template-columns: 1fr; }
   .chiffres { grid-template-columns: 1fr 1fr; }
+  .avis-simple { grid-template-columns: 1fr; }
+  .domaine-icones { grid-template-columns: 1fr 1fr; }
+  .domaine-icone { padding: 20px 10px; }
+  .domaine-icone strong { font-size: 18px; }
   .barre-appel { display: grid; grid-template-columns: 1fr 1fr; position: fixed; inset: auto 0 0; z-index: 150; background: var(--blanc); box-shadow: 0 -8px 24px -12px rgba(20, 30, 40, .4); }
   .barre-appel a { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 18px 10px; font-weight: 700; text-decoration: none; color: var(--encre); }
   .barre-appel svg { width: 18px; height: 18px; }

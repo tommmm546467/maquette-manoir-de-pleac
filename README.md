@@ -10,8 +10,8 @@ Combourg, en Ille-et-Vilaine). Elle n'a pas encore validé ce projet.
   concurrencer son site (manoirdepleac.com) ou ses annonces.
 - Les textes, les chiffres, les notes et les photos viennent de son site public, de sa fiche Google et de sa fiche
   Booking. Les citations des voyageurs sont reprises mot pour mot, avec le prénom ou les initiales d'origine.
-- Quatre photos des alentours (Saint-Malo, Mont-Saint-Michel, Dinan, Rennes) viennent de Wikimedia Commons en CC0 :
-  auteurs et pages d'origine dans les mentions légales de la maquette. Combourg et Dinard n'ont pas de photo.
+- Les photos du manoir, des gîtes et de l'orangerie sont celles publiées sur son site. Aucune photo de la région
+  n'est utilisée.
 - Le formulaire de questions et le panneau de réservation n'envoient rien : aucune donnée n'est collectée ici.
   Les prix du panneau sont une démonstration, calculée sur la grille de tarifs de son site.
 
